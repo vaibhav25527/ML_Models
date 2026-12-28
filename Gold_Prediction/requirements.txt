@@ -1,0 +1,5 @@
+# Python 3.12 (tested with Python 3.12.3)
+numpy==2.5.4
+pandas==3.0.6
+scikit-learn==1.9.1     # needs >= 1.8 (LogisticRegression uses the l1_ratio argument)
+matplotlib==3.11.2
